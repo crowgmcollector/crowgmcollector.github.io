@@ -7,6 +7,14 @@
     "destaque": true
   },
   {
+    "slug": "culdcept-carvalho",
+    "titulo": "CULDCEPT THE FIRST · SWITCH",
+    "tipo": "loja",
+    "url": "https://www.carvalhogames.com.br/culdcept-the-first-saturn-tribute-nintendo-switch",
+    "destaque": false,
+    "loja": "Carvalho Games"
+  },
+  {
     "slug": "venda-atelier-ryza-1",
     "titulo": "ATELIER RYZA (SWITCH)",
     "tipo": "venda",
